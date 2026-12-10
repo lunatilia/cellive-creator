@@ -27,7 +27,7 @@ podman run --privileged --rm -it \
 -t cellive-creator:el9 liveos-creator \
 --distribution="CentOS Stream" \
 --releasever="9" \
---config kickstart/centos-stream-9-live-gnome.cfg
+--config kickstart/centos-stream-9-live-gnome-ks.cfg
 ```
 
 ## References
