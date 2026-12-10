@@ -15,7 +15,7 @@ Creating CentOS Stream 10 LiveOS Image.
 podman build -t cellive-creator:el10 container/
 ```
 
-### Build the CentOS Stream 9 LiveOS
+### Build the CentOS Stream 10 LiveOS
 
 ```
 mkdir release
@@ -24,7 +24,7 @@ podman run --privileged --rm -it \
 -v /dev:/dev \
 -v $PWD/release:/release \
 -v $PWD/kickstart:/BUILDDIR/kickstart \
--t cellive-creator:el9 liveos-creator \
+-t cellive-creator:el10 liveos-creator \
 --distribution="CentOS Stream" \
 --releasever="10" \
 --config kickstart/centos-stream-10-live-gnome-ks.cfg
