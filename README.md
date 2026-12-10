@@ -1,18 +1,18 @@
 # cellive-creator
 
-Creating CentOS Stream 9 LiveOS Image.
+Creating CentOS Stream 10 LiveOS Image.
 
 ## Examples
 
 ### Execution Environment
 
-- CentOS Stream 9 (x86_64)
+- CentOS Stream 10 (x86_64)
 - podman installed
 
 ### Build cellive-creator
 
 ```
-podman build -t cellive-creator:el9 docker/
+podman build -t cellive-creator:el10 container/
 ```
 
 ### Build the CentOS Stream 9 LiveOS
@@ -26,8 +26,8 @@ podman run --privileged --rm -it \
 -v $PWD/kickstart:/BUILDDIR/kickstart \
 -t cellive-creator:el9 liveos-creator \
 --distribution="CentOS Stream" \
---releasever="9" \
---config kickstart/centos-stream-9-live-gnome.cfg
+--releasever="10" \
+--config kickstart/centos-stream-10-live-gnome-ks.cfg
 ```
 
 ## References
