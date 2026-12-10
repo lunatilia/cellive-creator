@@ -12,7 +12,7 @@ Creating CentOS Stream 9 LiveOS Image.
 ### Build cellive-creator
 
 ```
-podman build -t cellive-creator:el9 docker/
+podman build -t cellive-creator:el9 container/
 ```
 
 ### Build the CentOS Stream 9 LiveOS
